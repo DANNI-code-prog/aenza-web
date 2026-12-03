@@ -1,0 +1,17 @@
+Filtros, vista previa y descarga PDF de ejemplo: OK
+Contacto segmentado, errores, envío local, ticket y constancia: OK
+RA simulada y ficha 2D: OK
+RV, estaciones, pausa y modo 2D: OK
+Voz simulada y confirmación de búsqueda: OK
+Asistente local por reglas y fuente: OK
+IoT desconexión y revisión: OK
+Juego, error, reintento y tres misiones: OK
+Búsqueda global: OK
+Reflujo sin desbordamiento horizontal de página a 320px: OK
+Reflujo sin desbordamiento horizontal de página a 390px: OK
+Reflujo sin desbordamiento horizontal de página a 768px: OK
+Reflujo sin desbordamiento horizontal de página a 1440px: OK
+Menú móvil: OK
+Errores JavaScript durante los recorridos: 0
+
+Entorno: Chromium automatizado (Linux); no equivale a validación integral WCAG ni a pruebas en dispositivos físicos. Voz real, Safari, Edge, lectores de pantalla y servicios externos no comprobados.
